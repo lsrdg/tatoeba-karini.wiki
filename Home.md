@@ -4,8 +4,9 @@ Welcome to the tatoeba-karini wiki!
 - [Roadmap](Roadmap)
 
 ## Users
-- [Install](Installing-tatoeba-karini)
-- Documentation
+- [Installation](Installation)
+- [Documentation](Documentation)
+- [Troubleshooting](Troubleshooting)
 
 ## Issues, bugs, contributions
 
