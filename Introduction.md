@@ -1,5 +1,3 @@
-## Introduction
-
 Tatoeba.org has a great and free collaborative database of example sentences.
 Language learners can use it to study and learn words and expressions in 
 context. Tatoeba.org is real thing here. 
