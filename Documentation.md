@@ -165,3 +165,7 @@ expand to `$ man ./tatoeba-karini-manpage.1`.
 
 Again, check your system's/distro's documentation on how to deal with manually
 installed manpages.
+
+## Troubleshooting
+
+Please refer to [Troubleshooting](Troubleshooting.md).
