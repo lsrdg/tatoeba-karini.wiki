@@ -168,4 +168,4 @@ installed manpages.
 
 ## Troubleshooting
 
-Please refer to [Troubleshooting](Troubleshooting.md).
+Please refer to [Troubleshooting](Troubleshooting).
