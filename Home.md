@@ -24,6 +24,10 @@ However, there is a mirror of it on Gitlab: https://gitlab.com/lsrdg/tatoeba-kar
 
 The repository on Gitlab is to anyone who doesn't want to bother with Github to have an alternative to report issue. Keep mind that (at least for now) everything will be redirected to Github.
 
+For more information on how to contribute, please take a look at:
+
+- [Contributing](Contributing)
+
 ## License
 
 All the creative content (e.g. `sentences.csv` file) are licensed by Tatoeba.org
