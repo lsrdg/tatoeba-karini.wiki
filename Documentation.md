@@ -13,7 +13,7 @@ don't, please refer to either the [Introduction](introduction) or the
   - [browser](#browser)
   - [find](#find)
   - [id](#id)
-  - [list-languages](#list-languages)
+  - [abbreviate](#abbreviate)
   - [scrap](#scrap)
   - [translate](#translate)
   - [download](#download)
@@ -65,7 +65,7 @@ Tatoeba-karini has three groups of commands:
 |------------------|-------------------------------------------------------------------------------------------------------------------------|--------------------|------------------------------------------|
 | `browser` (or `b`)               | Open the browser in a new tab performing a search on tatoeba.org                                                        | 3 | `$ tatoeba-karini -b eng jpn breath`     | 
 | `find` (or `f`)               | Find sentences in X language containing the Y-term                                                                      | 2 |  `$ tatoeba_karini find yor water`          |
-| `list-languages`               | List languages and their abbreviation used by Tatoeba                                                                   | 1 |  `$ tatoeba_karini list-languages Japanese`           |
+| `abbreviate`               | List languages and their abbreviation used by Tatoeba                                                                   | 1 |  `$ tatoeba_karini abbreviate Japanese`           |
 | `scrap` (or `s`               | Scrap Tatoeba.org. Works in the same way as the main search on the website                                       | 3 |  `$ tatoeba_karini scrap eng ara watermelon` |
 | `translate` (or `t`)               | Search for sentences containing term in a specific language and the translation of the sentences in another language | 3 | `$ tatoeba_karini translate eng jpn air`        |
 | `id`               | Open Tatoeba on the browser searching by sentence's ID | 1                  | `$ tatoeba_karini id 825762`             |
@@ -89,10 +89,10 @@ $ python tatoeba_karini.py browser eng por water
 $ python tatoeba_karini.py find eng water
 ```
 
-### `list-languages`
+### `abbreviate`
 
 ```
-$ python tatoeba_karini.py list-languages Japanese
+$ python tatoeba_karini.py abbreviate Japanese
 ```
 
 ### `scrap`
